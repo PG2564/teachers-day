@@ -1,0 +1,98 @@
+body {
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    overflow: hidden;
+}
+
+span{
+    padding-top: 200px;
+    position: relative;
+    font-family: "lato", sans-serif;
+    top: 20px;
+    color: aquamarine;
+    display: inline-block;
+    font-size:5rem;
+    text-shadow: 0 1px 0 #b7b7b7, 0 2px 0 #b7b7b7, 0 3px 0 #b7b7b7, 0 4px 0 #b7b7b7, 0 5px 0 #b7b7b7, 0 6px 0 transparent, 0 px 0 transparent, 0 7px 0 transparent, 0 8px 0 transparent, 0 10px 10px rgba(0, 0, 0.5);
+    animation-duration: 2s ;
+     animation-name: bounce;}
+
+@keyframes bounce {
+
+   
+    100%{
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-30px);
+    }
+}
+
+/* Add animation delay to each letter */
+.word span:nth-child(1) {
+    animation-delay: 3.0s;
+}
+
+.word span:nth-child(2) {
+    animation-delay: 3.1s;
+}
+
+.word span:nth-child(3) {
+    animation-delay: 3.2s;
+}
+
+.word span:nth-child(4) {
+    animation-delay: 3.3s;
+}
+
+.word span:nth-child(5) {
+    animation-delay: 3.4s;
+}
+
+.word span:nth-child(6) {
+    animation-delay: 3.5s;
+}
+
+.word span:nth-child(7) {
+    animation-delay: 3.6s;
+}
+
+.word span:nth-child(8) {
+    animation-delay: 3.7s;
+}
+
+.word span:nth-child(9) {
+    animation-delay: 3.8s;
+}
+
+.word span:nth-child(10) {
+    animation-delay: 3.9s;
+}
+
+.word span:nth-child(11) {
+    animation-delay: 4.0s;
+}
+
+.word span:nth-child(12) {
+    animation-delay: 4.1s;
+}
+
+.word span:nth-child(13) {
+    animation-delay: 4.2s;
+}
+
+.word span:nth-child(14) {
+    animation-delay: 4.3s;
+}
+
+.word span:nth-child(15) {
+    animation-delay: 4.4s;
+}
+
+.word span:nth-child(16) {
+    animation-delay: 4.5s;
+}
+
